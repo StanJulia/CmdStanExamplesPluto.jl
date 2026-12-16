@@ -1,0 +1,9 @@
+Manifest.toml
+test/logs/
+notebooks/RedCardsStudy/RedCardData.csv
+
+# Stray CmdStan output
+output.csv
+output_config.json
+
+.DS_Store
