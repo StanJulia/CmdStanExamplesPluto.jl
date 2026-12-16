@@ -1,19 +1,8 @@
 ### A Pluto.jl notebook ###
-# v0.20.4
+# v1.1.1
 
 using Markdown
 using InteractiveUtils
-
-# ╔═╡ 66f2086f-3f92-5ccf-85f7-955986a1c27d
-md"""
-# Bernoulli: the "hello world" of Stan
-
-Ten coin flips, three heads: what is the probability `theta` of heads? With a
-`beta(1, 1)` prior the exact posterior is `Beta(4, 8)`, so the draws can be
-checked against it. The results are read back in several forms.
-
-This notebook runs `examples/Bernoulli/bernoulli.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
-"""
 
 # ╔═╡ 400b2c14-f92c-5e24-aa28-15ac8b5619b3
 using Pkg
@@ -36,6 +25,17 @@ begin
 	# Used by this example
 	using Distributions
 end
+
+# ╔═╡ 66f2086f-3f92-5ccf-85f7-955986a1c27d
+md"""
+# Bernoulli: the "hello world" of Stan
+
+Ten coin flips, three heads: what is the probability `theta` of heads? With a
+`beta(1, 1)` prior the exact posterior is `Beta(4, 8)`, so the draws can be
+checked against it. The results are read back in several forms.
+
+This notebook runs `examples/Bernoulli/bernoulli.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
+"""
 
 # ╔═╡ 04bc56dd-41a7-5069-b204-7d36625df25b
 notebook_layout()
@@ -79,6 +79,9 @@ m = StanModel("bernoulli", bernoulli_stan)
 
 # ╔═╡ 4770dbe9-8a39-539c-b214-6a3091b57df9
 bernoulli_fit = stan(m, Sample(); data = bernoulli_data, seed = 123)
+
+# ╔═╡ 347c8e39-e1c5-438f-a839-61ac4aab4d70
+DataFrame(stan_summary(bernoulli_fit))
 
 # ╔═╡ 53c465e9-ae72-5d2c-8a70-eccba63ff8a3
 md"""
@@ -161,6 +164,7 @@ end
 # ╟─de7bf3cd-bc9f-5735-a8b3-b650571d3c55
 # ╠═9a8e3f8b-22ad-5835-8bcf-622ae31f8f2b
 # ╠═4770dbe9-8a39-539c-b214-6a3091b57df9
+# ╠═347c8e39-e1c5-438f-a839-61ac4aab4d70
 # ╟─53c465e9-ae72-5d2c-8a70-eccba63ff8a3
 # ╠═425101b5-6ec7-543e-ae1f-71391618704b
 # ╟─c371a00c-aab6-5590-890e-bb0325ee7aaa

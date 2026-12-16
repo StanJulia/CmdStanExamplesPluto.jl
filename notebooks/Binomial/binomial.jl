@@ -1,19 +1,8 @@
 ### A Pluto.jl notebook ###
-# v0.20.4
+# v1.1.1
 
 using Markdown
 using InteractiveUtils
-
-# ╔═╡ c8e6ddf4-0116-5667-b609-c76e4f621d96
-md"""
-# Binomial: inferring a rate
-
-Five successes in ten trials. The program also draws from the prior
-(`thetaprior`) and makes prior and posterior predictive draws of the count in
-`generated quantities`.
-
-This notebook runs `examples/Binomial/binomial.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
-"""
 
 # ╔═╡ ddc7b9ef-b29d-560a-89f8-d5a0060cb996
 using Pkg
@@ -34,6 +23,17 @@ begin
 	# Page layout, from the StatisticalRethinking support package
 	using StatisticalRethinkingCmdStanPlutoSupport: notebook_layout
 end
+
+# ╔═╡ c8e6ddf4-0116-5667-b609-c76e4f621d96
+md"""
+# Binomial: inferring a rate
+
+Five successes in ten trials. The program also draws from the prior
+(`thetaprior`) and makes prior and posterior predictive draws of the count in
+`generated quantities`.
+
+This notebook runs `examples/Binomial/binomial.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
+"""
 
 # ╔═╡ 0c9aac1c-6418-5ab1-8a7f-a9f718f40653
 notebook_layout()
@@ -81,6 +81,9 @@ m = StanModel("binomial", binomial_stan)
 
 # ╔═╡ 9076b5e5-b11c-563b-b49c-b8f027e7cc36
 binomial_fit = stan(m; data = (n = 10, k = 5))
+
+# ╔═╡ c391ade5-48af-4daa-af90-eebc29c5b6eb
+DataFrame(stan_summary(binomial_fit))
 
 # ╔═╡ 2c9ca3c3-9216-5ff2-9b79-26dd8ad37f89
 md"""
@@ -148,6 +151,7 @@ end
 # ╟─b476ab5f-a851-5277-8a21-b724453f4dd2
 # ╠═91baa5e6-7787-5c54-bae6-de36eddbe3ef
 # ╠═9076b5e5-b11c-563b-b49c-b8f027e7cc36
+# ╠═c391ade5-48af-4daa-af90-eebc29c5b6eb
 # ╟─2c9ca3c3-9216-5ff2-9b79-26dd8ad37f89
 # ╠═5a9603c7-7514-5799-9ed5-982745649c6f
 # ╠═efb9bd69-29e9-516c-b0c2-f10e65046af3

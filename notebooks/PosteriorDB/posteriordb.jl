@@ -1,20 +1,8 @@
 ### A Pluto.jl notebook ###
-# v0.20.4
+# v1.1.1
 
 using Markdown
 using InteractiveUtils
-
-# ╔═╡ 55cec120-1688-5013-bb5a-6be2e5fe008a
-md"""
-# A posteriordb model against its reference posterior
-
-[posteriordb](https://github.com/stan-dev/posteriordb) collects models, data
-and reference posteriors. This notebook runs the centered eight schools model
-from it and compares the result with the reference draws. The centered form
-has divergent transitions, even with `delta = 0.95`.
-
-This notebook runs `examples/PosteriorDB/posteriordb.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
-"""
 
 # ╔═╡ 5abbe568-0ae1-5787-ae42-f7fcb53785cd
 using Pkg
@@ -37,6 +25,18 @@ begin
 	# Used by this example
 	using PosteriorDB
 end
+
+# ╔═╡ 55cec120-1688-5013-bb5a-6be2e5fe008a
+md"""
+# A posteriordb model against its reference posterior
+
+[posteriordb](https://github.com/stan-dev/posteriordb) collects models, data
+and reference posteriors. This notebook runs the centered eight schools model
+from it and compares the result with the reference draws. The centered form
+has divergent transitions, even with `delta = 0.95`.
+
+This notebook runs `examples/PosteriorDB/posteriordb.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
+"""
 
 # ╔═╡ 46f8566f-e21b-5ff6-8943-c4d7213a8de2
 notebook_layout()

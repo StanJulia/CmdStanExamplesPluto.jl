@@ -1,19 +1,8 @@
 ### A Pluto.jl notebook ###
-# v0.20.4
+# v1.1.1
 
 using Markdown
 using InteractiveUtils
-
-# ╔═╡ 21b6544c-504e-598c-aaec-8adc16055e5a
-md"""
-# Eight schools as InferenceData
-
-The eight schools results as an `InferenceObjects.InferenceData`, with groups
-for the warmup draws, the log likelihood, the posterior predictive draws and
-the observed data.
-
-This notebook runs `examples/InferenceData/inferencedata.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
-"""
 
 # ╔═╡ 8ee9cd56-ca29-59db-9d48-64039ae36beb
 using Pkg
@@ -36,6 +25,17 @@ begin
 	# Used by this example
 	using InferenceObjects
 end
+
+# ╔═╡ 21b6544c-504e-598c-aaec-8adc16055e5a
+md"""
+# Eight schools as InferenceData
+
+The eight schools results as an `InferenceObjects.InferenceData`, with groups
+for the warmup draws, the log likelihood, the posterior predictive draws and
+the observed data.
+
+This notebook runs `examples/InferenceData/inferencedata.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
+"""
 
 # ╔═╡ 9531dab8-c4c8-5417-930c-f375326a280c
 notebook_layout()

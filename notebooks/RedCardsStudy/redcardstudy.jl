@@ -1,24 +1,8 @@
 ### A Pluto.jl notebook ###
-# v0.20.4
+# v1.1.1
 
 using Markdown
 using InteractiveUtils
-
-# ╔═╡ 4626c90b-3c33-587e-81a9-e0facb356a0b
-md"""
-# Red cards study: within-chain parallelism
-
-Do soccer referees give more red cards to players with darker skin? A
-logistic regression on 146,000 player–referee pairs, written twice: plainly,
-and with `reduce_sum` so each chain can use several threads. The runs compare
-one process per chain with CmdStan's own chains and C++ threads (models are
-built with `STAN_THREADS` by default). It takes a few minutes.
-
-The 32 MB data file comes from Stan.jl; the notebook downloads it once into
-its own folder.
-
-This notebook runs `examples/RedCardsStudy/redcardstudy.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
-"""
 
 # ╔═╡ aa5e31d2-accb-53eb-9230-561417316e6b
 using Pkg
@@ -41,6 +25,22 @@ begin
 	# Used by this example
 	using CSV, Downloads
 end
+
+# ╔═╡ 4626c90b-3c33-587e-81a9-e0facb356a0b
+md"""
+# Red cards study: within-chain parallelism
+
+Do soccer referees give more red cards to players with darker skin? A
+logistic regression on 146,000 player–referee pairs, written twice: plainly,
+and with `reduce_sum` so each chain can use several threads. The runs compare
+one process per chain with CmdStan's own chains and C++ threads (models are
+built with `STAN_THREADS` by default). It takes a few minutes.
+
+The 32 MB data file comes from Stan.jl; the notebook downloads it once into
+its own folder.
+
+This notebook runs `examples/RedCardsStudy/redcardstudy.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
+"""
 
 # ╔═╡ ab70df19-79cd-5fed-959a-c45ac8d157e8
 notebook_layout()
