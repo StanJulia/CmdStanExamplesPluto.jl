@@ -85,7 +85,7 @@ jobs:
         run: julia --color=yes --project="$HOME/.julia/dev/CmdStanExamplesPluto" "$HOME/.julia/dev/CmdStanExamplesPluto/test/runtests.jl"
       - name: Upload notebook logs
         if: failure()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: logs-${{ matrix.os }}-julia-${{ matrix.julia }}
           path: CmdStanExamplesPluto/test/logs
