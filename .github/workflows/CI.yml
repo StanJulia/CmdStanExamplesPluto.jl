@@ -74,7 +74,7 @@ jobs:
       - uses: julia-actions/setup-julia@v2
         with:
           version: ${{ matrix.julia }}
-      - uses: julia-actions/cache@v2
+      - uses: julia-actions/cache@v3
       - name: Install dependencies
         shell: bash
         run: julia --color=yes --project="$HOME/.julia/dev/CmdStanExamplesPluto" -e 'using Pkg; Pkg.instantiate(); Pkg.precompile()'
