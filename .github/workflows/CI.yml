@@ -33,10 +33,10 @@ jobs:
       # The notebooks activate ~/.julia/dev/CmdStanExamplesPluto, and Project.toml
       # finds CmdStanExamples at ../CmdStanExamples, so both are linked there below.
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           path: CmdStanExamplesPluto
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           repository: StanJulia/CmdStanExamples.jl
           path: CmdStanExamples
