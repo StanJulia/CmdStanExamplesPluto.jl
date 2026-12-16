@@ -1,7 +1,7 @@
 """
     CmdStanExamplesPluto
 
-Helpers for the Pluto notebooks in this project: page layout, a summary table,
+Helpers for the Pluto notebooks in this project: a summary table,
 and AlgebraOfGraphics plots of CmdStan.jl results (densities, traces,
 intervals and pair plots).
 
@@ -17,24 +17,8 @@ using DataFrames
 using AlgebraOfGraphics
 using CairoMakie
 
-export notebook_layout, expand_vars, draws_long, summary_df,
+export expand_vars, draws_long, summary_df,
     plot_density, plot_trace, plot_intervals, plot_pairs
-
-"""
-    notebook_layout(; left = "max(80px, 5%)", right = "max(160px, 15%)")
-
-Widen Pluto's main column. Use as the value of a cell.
-"""
-notebook_layout(; left = "max(80px, 5%)", right = "max(160px, 15%)") = HTML("""
-<style>
-    main {
-        margin: 0 auto;
-        max-width: 2000px;
-        padding-left: $left;
-        padding-right: $right;
-    }
-</style>
-""")
 
 const META_COLUMNS = ("chain", "draw")
 is_internal(name::AbstractString) = endswith(name, "__")

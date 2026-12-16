@@ -31,6 +31,8 @@ begin
 	using CairoMakie, AlgebraOfGraphics
 	# Plot helpers of this project, Pluto widgets, checks
 	using CmdStanExamplesPluto, PlutoUI, Test
+	# Page layout, from the StatisticalRethinking support package
+	using StatisticalRethinkingCmdStanPlutoSupport: notebook_layout
 end
 
 # ╔═╡ 82aa252a-8060-59b5-bf07-2362ef2ad27e

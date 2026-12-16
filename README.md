@@ -58,10 +58,13 @@ takes a `StanResult` or a `DataFrame` made from it:
 | `plot_intervals(fit, vars)` | the mean and 5%–95% interval of each element |
 | `plot_pairs(fit, "a", "b")` | a scatter plot of two columns, colored by chain |
 | `draws_long(fit, vars)` | the draws in long form (`chain`, `draw`, `parameter`, `value`), for your own AlgebraOfGraphics plots |
-| `notebook_layout()` | widens Pluto's main column |
 
 Variables are given by their Stan name: `:b` selects `b.1`, `b.2`, …, while
 `"Rho.1.2"` selects a single element.
+
+`notebook_layout()`, which widens Pluto's main column, comes from
+[StatisticalRethinkingCmdStanPlutoSupport.jl](https://github.com/StatisticalRethinkingJulia/StatisticalRethinkingCmdStanPlutoSupport.jl);
+the notebooks import only that name from it.
 
 `density` is exported by both Makie and AlgebraOfGraphics, so the notebooks
 write `AlgebraOfGraphics.density()`.
