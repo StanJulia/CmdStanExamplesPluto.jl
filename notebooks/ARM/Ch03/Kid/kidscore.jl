@@ -1,19 +1,8 @@
 ### A Pluto.jl notebook ###
-# v0.20.4
+# v1.1.1
 
 using Markdown
 using InteractiveUtils
-
-# ╔═╡ 8d37738d-a257-58c4-b491-7e5a20b6df67
-md"""
-# ARM chapter 3: kid's test scores
-
-From Gelman and Hill, *Data Analysis Using Regression and Multilevel/Hierarchical
-Models*, chapter 3: a child's test score on whether the mother finished high
-school and on her IQ, for 434 children.
-
-This notebook runs `examples/ARM/Ch03/Kid/kidscore.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
-"""
 
 # ╔═╡ 7fb32b86-acff-534a-95ad-2170bbf469d7
 using Pkg
@@ -34,6 +23,17 @@ begin
 	# Page layout, from the StatisticalRethinking support package
 	using StatisticalRethinkingCmdStanPlutoSupport: notebook_layout
 end
+
+# ╔═╡ 8d37738d-a257-58c4-b491-7e5a20b6df67
+md"""
+# ARM chapter 3: kid's test scores
+
+From Gelman and Hill, *Data Analysis Using Regression and Multilevel/Hierarchical
+Models*, chapter 3: a child's test score on whether the mother finished high
+school and on her IQ, for 434 children.
+
+This notebook runs `examples/ARM/Ch03/Kid/kidscore.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
+"""
 
 # ╔═╡ 82aa252a-8060-59b5-bf07-2362ef2ad27e
 notebook_layout()

@@ -1,18 +1,8 @@
 ### A Pluto.jl notebook ###
-# v0.20.4
+# v1.1.1
 
 using Markdown
 using InteractiveUtils
-
-# ╔═╡ ce867035-61d9-54ca-925c-103965bee0cd
-md"""
-# Walkthrough 1: run a model, read the draws
-
-The smallest complete run: compile the Bernoulli model, sample 4 chains and
-look at the draws as a DataFrame.
-
-This notebook runs `examples/Walkthrough/walkthrough1.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
-"""
 
 # ╔═╡ 1137348f-a173-5df7-a257-5102c4063c1b
 using Pkg
@@ -33,6 +23,16 @@ begin
 	# Page layout, from the StatisticalRethinking support package
 	using StatisticalRethinkingCmdStanPlutoSupport: notebook_layout
 end
+
+# ╔═╡ ce867035-61d9-54ca-925c-103965bee0cd
+md"""
+# Walkthrough 1: run a model, read the draws
+
+The smallest complete run: compile the Bernoulli model, sample 4 chains and
+look at the draws as a DataFrame.
+
+This notebook runs `examples/Walkthrough/walkthrough1.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
+"""
 
 # ╔═╡ 2e251740-a5ca-56a0-9bb7-6f5c3ae10008
 notebook_layout()
@@ -98,6 +98,9 @@ md"""
 # ╔═╡ 9e2e924c-eddc-52d1-8264-655eec3dcf4c
 summary_df(walk1_fit)
 
+# ╔═╡ af83ff47-1674-4f64-bf6d-02229e502192
+
+
 # ╔═╡ ce134934-71b8-5fe5-8a61-eb91d9a96234
 md"""
 ## Plots
@@ -139,6 +142,7 @@ end
 # ╠═c807a969-b6d5-5a45-b293-a9c3889f1557
 # ╟─58decbbe-a15c-5605-b84f-f5b90372a180
 # ╠═9e2e924c-eddc-52d1-8264-655eec3dcf4c
+# ╠═af83ff47-1674-4f64-bf6d-02229e502192
 # ╟─ce134934-71b8-5fe5-8a61-eb91d9a96234
 # ╠═043441f3-50c2-5d6b-945b-e8710e982dbc
 # ╠═3342455f-d76b-5edb-bae0-30306d74649a
