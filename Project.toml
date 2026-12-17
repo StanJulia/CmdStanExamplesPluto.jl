@@ -1,7 +1,7 @@
 name = "CmdStanExamplesPluto"
 uuid = "dcaf991c-0987-495d-9d1d-b08a5e89d889"
-authors = ["Rob J Goedman <goedman@icloud.com>"]
 version = "0.1.0"
+authors = ["Rob J Goedman <goedman@icloud.com>"]
 
 [deps]
 AlgebraOfGraphics = "cbdf2221-f076-402e-a563-3d30da359d67"
@@ -24,12 +24,12 @@ Statistics = "10745b16-79ce-11e8-11f9-7d13ad32a3b2"
 StatsBase = "2913bbd2-ae8a-5f71-8c99-4fb6c76f3a91"
 Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
 
-[sources]
-CmdStanExamples = {path = "../CmdStanExamples"}
+[sources.CmdStanExamples]
+path = "../CmdStanExamples"
 
 [compat]
 AlgebraOfGraphics = "0.13"
-CSV = "0.10"
+CSV = "0.10, 1"
 CairoMakie = "0.15"
 CmdStan = "7"
 CmdStanExamples = "0.1"
