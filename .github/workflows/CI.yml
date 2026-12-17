@@ -21,7 +21,10 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, macos-latest]
+        # macOS runners are often unavailable for 15 minutes or more, and a job that
+        # never starts fails the run. So pushes to main (and tags) run without macOS;
+        # pull requests, the weekly schedule and manual runs include it.
+        os: ${{ fromJSON(github.event_name == 'push' && '["ubuntu-latest"]' || '["ubuntu-latest", "macos-latest"]') }}
         julia: ['1']
         cmdstan: ['2.40.0']
         include:
