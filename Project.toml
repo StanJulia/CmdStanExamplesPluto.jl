@@ -29,7 +29,7 @@ path = "../CmdStanExamples"
 
 [compat]
 AlgebraOfGraphics = "0.13"
-CSV = "0.10"
+CSV = "0.10, 1"
 CairoMakie = "0.15"
 CmdStan = "7"
 CmdStanExamples = "0.1"
