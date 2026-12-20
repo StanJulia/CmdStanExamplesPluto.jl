@@ -60,20 +60,34 @@ function draws_long(x, vars = nothing)
 end
 
 """
-    summary_df(r::StanResult, vars = nothing; columns) -> DataFrame
+    summary_df(r::StanResult, vars = nothing; columns = nothing,
+               percentiles = nothing, sig_figs = nothing) -> DataFrame
 
 CmdStan's `stansummary` as a DataFrame, without CmdStan's own rows
 (`lp__`, …), for the variables in `vars` (all of them by default).
+
+All of `stansummary`'s columns are shown: Mean, MCSE, StdDev, MAD, the
+percentiles, ESS_bulk, ESS_tail, ESS_bulk/s and R_hat. Pass `columns` (names
+of columns to keep, `"name"` always included) for a narrower table.
+`percentiles` and `sig_figs` go to `stan_summary`.
+
+### Example
+```julia
+summary_df(fit, [:mu, :tau])
+summary_df(fit; columns = ["Mean", "MAD", "ESS_bulk", "R_hat"])
+summary_df(fit; percentiles = [2.5, 50, 97.5])
+```
 """
-function summary_df(r::StanResult, vars = nothing;
-        columns = ["name", "Mean", "StdDev", "5%", "50%", "95%", "ESS_bulk", "R_hat"])
-    s = DataFrame(stan_summary(r))
+function summary_df(r::StanResult, vars = nothing; columns = nothing,
+        percentiles = nothing, sig_figs = nothing)
+    s = DataFrame(stan_summary(r; percentiles, sig_figs))
     s = s[.!endswith.(s.name, "__"), :]
     if vars !== nothing
         keep = string.(collect(vars))
         s = s[[any(v -> n == v || startswith(n, v * "["), keep) for n in s.name], :]
     end
-    select(s, intersect(columns, names(s)))
+    columns === nothing && return s
+    select(s, unique(["name"; intersect(string.(columns), names(s))]))
 end
 
 # Figure size for `n` facets laid out in a grid of at most 3 columns.

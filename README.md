@@ -52,7 +52,7 @@ takes a `StanResult` or a `DataFrame` made from it:
 
 | Function | What it does |
 |---|---|
-| `summary_df(fit, vars)` | CmdStan's `stansummary` as a DataFrame, without `lp__` and the other sampler columns |
+| `summary_df(fit, vars)` | CmdStan's `stansummary` as a DataFrame, all its columns (Mean, MCSE, StdDev, MAD, percentiles, ESS, R_hat), without `lp__` and the other sampler rows; `columns = [...]` narrows it |
 | `plot_density(fit, vars)` | a density per variable, one line per chain |
 | `plot_trace(fit, vars)` | a trace plot per variable |
 | `plot_intervals(fit, vars)` | the mean and 5%–95% interval of each element |
