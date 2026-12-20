@@ -47,8 +47,10 @@ Switching between notebooks is also much faster this way.
 
 ## Plot helpers
 
-`src/CmdStanExamplesPluto.jl` holds the helpers the notebooks share. Each one
-takes a `StanResult` or a `DataFrame` made from it:
+`src/CmdStanExamplesPluto.jl` holds the helpers the notebooks share. They take
+a `StanResult`; `plot_density`, `plot_trace`, `plot_pairs` and `draws_long` also
+take a `DataFrame` made from one. `summary_df` and `plot_intervals` run CmdStan's
+`stansummary`, so they need the `StanResult` itself:
 
 | Function | What it does |
 |---|---|
