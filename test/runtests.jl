@@ -42,7 +42,11 @@ end
 function run_notebook(path)
     logfile = joinpath(LOG_DIR, replace(relpath(path, NOTEBOOK_DIR), r"[/ :]" => "_") * ".log")
     script = "using REPL; include(REPL.softscope, ARGS[1])"
-    cmd = `$(Base.julia_cmd()) --project=$PROJECT_DIR -e $script $path`
+    # `Pkg.test()` sets JULIA_LOAD_PATH (and JULIA_PROJECT) for its own process,
+    # without `@stdlib`, so a notebook process would not find REPL. Each notebook
+    # gets Julia's default load path, as when this file is run directly.
+    env = filter(p -> !(p.first in ("JULIA_LOAD_PATH", "JULIA_PROJECT")), ENV)
+    cmd = setenv(`$(Base.julia_cmd()) --project=$PROJECT_DIR -e $script $path`, env)
     start = time()
     proc = open(pipeline(ignorestatus(cmd); stdout = logfile, stderr = logfile, append = false))
     timed_out = false
