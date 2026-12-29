@@ -1,5 +1,7 @@
 # CmdStanExamplesPluto
 
+[![notebooks](https://github.com/StanJulia/CmdStanExamplesPluto.jl/actions/workflows/CI.yml/badge.svg?branch=main)](https://github.com/StanJulia/CmdStanExamplesPluto.jl/actions/workflows/CI.yml?query=branch%3Amain)
+
 Pluto notebooks for the [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl)
 examples, one notebook per example script. Each notebook runs the example with
 [CmdStan.jl](https://github.com/StanJulia/CmdStan.jl) 7, shows the summary and
