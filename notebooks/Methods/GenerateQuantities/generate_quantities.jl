@@ -1,20 +1,8 @@
 ### A Pluto.jl notebook ###
-# v0.20.4
+# v1.1.2
 
 using Markdown
 using InteractiveUtils
-
-# ╔═╡ db7cfd04-478e-5e40-8d2d-d62b6f8841f7
-md"""
-# Generating quantities from existing draws
-
-`GenerateQuantities(fitted_params = fit)` reruns only the `generated
-quantities` block on the draws of an earlier run. v10's
-`stan_generate_quantities(sm, chain)` took one chain of the last run; here all
-chains of a result (or chosen CSV files) are handled by one CmdStan process.
-
-This notebook runs `examples/Methods/GenerateQuantities/generate_quantities.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
-"""
 
 # ╔═╡ c2590349-1e3d-529b-8b74-c1bfb33c33b3
 using Pkg
@@ -35,6 +23,18 @@ begin
 	# Page layout, from the StatisticalRethinking support package
 	using StatisticalRethinkingCmdStanPlutoSupport: notebook_layout
 end
+
+# ╔═╡ db7cfd04-478e-5e40-8d2d-d62b6f8841f7
+md"""
+# Generating quantities from existing draws
+
+`GenerateQuantities(fitted_params = fit)` reruns only the `generated
+quantities` block on the draws of an earlier run. v10's
+`stan_generate_quantities(sm, chain)` took one chain of the last run; here all
+chains of a result (or chosen CSV files) are handled by one CmdStan process.
+
+This notebook runs `examples/Methods/GenerateQuantities/generate_quantities.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
+"""
 
 # ╔═╡ 20f10dcf-f065-5d0a-906d-9f2102046557
 notebook_layout()

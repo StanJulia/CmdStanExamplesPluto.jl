@@ -1,20 +1,8 @@
 ### A Pluto.jl notebook ###
-# v0.20.4
+# v1.1.2
 
 using Markdown
 using InteractiveUtils
-
-# ╔═╡ a3e26387-a86b-5523-a3a2-66852508c638
-md"""
-# Optimize: the posterior mode
-
-`Optimize` finds the mode with L-BFGS. With `save_iterations = true` every
-iteration is kept; with `jacobian = true` the mode is taken on the
-unconstrained scale (a MAP estimate of the transformed density), which for
-this model moves it from 3/10 toward 4/12.
-
-This notebook runs `examples/Methods/Optimize/optimize.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
-"""
 
 # ╔═╡ be2b8e76-e60c-5d66-a4a7-fcf2eed8a203
 using Pkg
@@ -37,6 +25,18 @@ begin
 	# Used by this example
 	using Distributions
 end
+
+# ╔═╡ a3e26387-a86b-5523-a3a2-66852508c638
+md"""
+# Optimize: the posterior mode
+
+`Optimize` finds the mode with L-BFGS. With `save_iterations = true` every
+iteration is kept; with `jacobian = true` the mode is taken on the
+unconstrained scale (a MAP estimate of the transformed density), which for
+this model moves it from 3/10 toward 4/12.
+
+This notebook runs `examples/Methods/Optimize/optimize.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
+"""
 
 # ╔═╡ a9ca308a-4805-5299-a610-097ee3c31af2
 notebook_layout()

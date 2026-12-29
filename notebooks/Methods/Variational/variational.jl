@@ -1,18 +1,8 @@
 ### A Pluto.jl notebook ###
-# v0.20.4
+# v1.1.2
 
 using Markdown
 using InteractiveUtils
-
-# ╔═╡ 50eca435-30ce-5e1f-b555-de1780a75c58
-md"""
-# Variational inference (ADVI)
-
-ADVI fits a normal approximation on the unconstrained scale. Its draws are
-compared with the exact posterior `Beta(4, 8)`.
-
-This notebook runs `examples/Methods/Variational/variational.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
-"""
 
 # ╔═╡ 8f4812cb-13e2-57e1-846f-19dc968e697f
 using Pkg
@@ -35,6 +25,16 @@ begin
 	# Used by this example
 	using Distributions
 end
+
+# ╔═╡ 50eca435-30ce-5e1f-b555-de1780a75c58
+md"""
+# Variational inference (ADVI)
+
+ADVI fits a normal approximation on the unconstrained scale. Its draws are
+compared with the exact posterior `Beta(4, 8)`.
+
+This notebook runs `examples/Methods/Variational/variational.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
+"""
 
 # ╔═╡ 72b0cca1-dc94-5c46-a04a-92e0cc19a3f3
 notebook_layout()

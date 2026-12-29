@@ -1,19 +1,8 @@
 ### A Pluto.jl notebook ###
-# v0.20.4
+# v1.1.2
 
 using Markdown
 using InteractiveUtils
-
-# ╔═╡ f1d8188b-54b5-5891-8834-dc89d6670b37
-md"""
-# #include and string interpolation
-
-A Stan program can `#include` files; the folders searched are given with
-`include_paths`. A Julia string can also interpolate into the program:
-here the name of the included file.
-
-This notebook runs `examples/Methods/Include/include.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
-"""
 
 # ╔═╡ 23854835-7262-5627-8af9-e50276493c05
 using Pkg
@@ -34,6 +23,17 @@ begin
 	# Page layout, from the StatisticalRethinking support package
 	using StatisticalRethinkingCmdStanPlutoSupport: notebook_layout
 end
+
+# ╔═╡ f1d8188b-54b5-5891-8834-dc89d6670b37
+md"""
+# #include and string interpolation
+
+A Stan program can `#include` files; the folders searched are given with
+`include_paths`. A Julia string can also interpolate into the program:
+here the name of the included file.
+
+This notebook runs `examples/Methods/Include/include.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
+"""
 
 # ╔═╡ ec0730b7-fd3b-55a9-a8ab-154a1d3710f9
 notebook_layout()

@@ -1,18 +1,8 @@
 ### A Pluto.jl notebook ###
-# v0.20.4
+# v1.1.2
 
 using Markdown
 using InteractiveUtils
-
-# ╔═╡ 490f81a0-83e5-5f27-a5a8-e6de697f8459
-md"""
-# Binormal: a model without data
-
-No data at all: the sampler draws from a bivariate normal with correlation 0.1.
-`y` is a vector, so its columns in the DataFrame are `y.1` and `y.2`.
-
-This notebook runs `examples/Binormal/binormal.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
-"""
 
 # ╔═╡ dd366bd5-0b40-5d02-a866-acf2d6a49717
 using Pkg
@@ -33,6 +23,16 @@ begin
 	# Page layout, from the StatisticalRethinking support package
 	using StatisticalRethinkingCmdStanPlutoSupport: notebook_layout
 end
+
+# ╔═╡ 490f81a0-83e5-5f27-a5a8-e6de697f8459
+md"""
+# Binormal: a model without data
+
+No data at all: the sampler draws from a bivariate normal with correlation 0.1.
+`y` is a vector, so its columns in the DataFrame are `y.1` and `y.2`.
+
+This notebook runs `examples/Binormal/binormal.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
+"""
 
 # ╔═╡ 2cd5e1c9-2e1f-52d2-a512-af45dc14990f
 notebook_layout()

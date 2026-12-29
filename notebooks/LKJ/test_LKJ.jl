@@ -1,20 +1,8 @@
 ### A Pluto.jl notebook ###
-# v0.20.4
+# v1.1.2
 
 using Markdown
 using InteractiveUtils
-
-# ╔═╡ 30bf8908-6356-544e-8e2d-5d0114aa8a71
-md"""
-# A covariance matrix two ways
-
-Observations from a 3-dimensional normal with known correlations and scales.
-The covariance is estimated twice: with a `corr_matrix` and an `lkj_corr`
-prior, and with its Cholesky factor (`cholesky_factor_corr`,
-`lkj_corr_cholesky`). Both should recover the true values and agree.
-
-This notebook runs `examples/LKJ/test_LKJ.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
-"""
 
 # ╔═╡ 49ffb9af-0001-5e12-9dcc-687f8d46d45d
 using Pkg
@@ -37,6 +25,18 @@ begin
 	# Used by this example
 	using Distributions, LinearAlgebra, Random
 end
+
+# ╔═╡ 30bf8908-6356-544e-8e2d-5d0114aa8a71
+md"""
+# A covariance matrix two ways
+
+Observations from a 3-dimensional normal with known correlations and scales.
+The covariance is estimated twice: with a `corr_matrix` and an `lkj_corr`
+prior, and with its Cholesky factor (`cholesky_factor_corr`,
+`lkj_corr_cholesky`). Both should recover the true values and agree.
+
+This notebook runs `examples/LKJ/test_LKJ.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
+"""
 
 # ╔═╡ fa19fee9-b229-5a9c-bdbd-0c2eb7f45602
 notebook_layout()

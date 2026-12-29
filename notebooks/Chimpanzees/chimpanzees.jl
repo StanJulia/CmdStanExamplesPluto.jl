@@ -1,19 +1,8 @@
 ### A Pluto.jl notebook ###
-# v0.20.4
+# v1.1.2
 
 using Markdown
 using InteractiveUtils
-
-# ╔═╡ b4b7b137-df31-52bf-a14c-de2fafe9d148
-md"""
-# Collinear predictors (Statistical Rethinking m6.1)
-
-Model m6.1 again (height on both leg lengths), this time to show more ways of
-reading results: a nested DataFrame, selected chains, and a run with fixed
-starting values.
-
-This notebook runs `examples/Chimpanzees/chimpanzees.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
-"""
 
 # ╔═╡ 14031381-6d92-5075-8e02-b2048ae01821
 using Pkg
@@ -36,6 +25,17 @@ begin
 	# Used by this example
 	using Distributions, Random
 end
+
+# ╔═╡ b4b7b137-df31-52bf-a14c-de2fafe9d148
+md"""
+# Collinear predictors (Statistical Rethinking m6.1)
+
+Model m6.1 again (height on both leg lengths), this time to show more ways of
+reading results: a nested DataFrame, selected chains, and a run with fixed
+starting values.
+
+This notebook runs `examples/Chimpanzees/chimpanzees.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
+"""
 
 # ╔═╡ 4d2c175e-13ae-5894-b9d5-6c364fc1f87f
 notebook_layout()

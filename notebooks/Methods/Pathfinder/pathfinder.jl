@@ -1,19 +1,8 @@
 ### A Pluto.jl notebook ###
-# v0.20.4
+# v1.1.2
 
 using Markdown
 using InteractiveUtils
-
-# ╔═╡ 629cf80c-22ec-52ff-ac35-ec8b8114d994
-md"""
-# Pathfinder, and starting the sampler from it
-
-Pathfinder gives fast approximate draws from the posterior. Passed as `init`,
-its draws start the sampler: one init per chain, drawn from the Pathfinder
-draws.
-
-This notebook runs `examples/Methods/Pathfinder/pathfinder.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
-"""
 
 # ╔═╡ da51f2c7-3f51-5a99-99d6-eb8444ecfd66
 using Pkg
@@ -34,6 +23,17 @@ begin
 	# Page layout, from the StatisticalRethinking support package
 	using StatisticalRethinkingCmdStanPlutoSupport: notebook_layout
 end
+
+# ╔═╡ 629cf80c-22ec-52ff-ac35-ec8b8114d994
+md"""
+# Pathfinder, and starting the sampler from it
+
+Pathfinder gives fast approximate draws from the posterior. Passed as `init`,
+its draws start the sampler: one init per chain, drawn from the Pathfinder
+draws.
+
+This notebook runs `examples/Methods/Pathfinder/pathfinder.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
+"""
 
 # ╔═╡ a069b78e-8dcc-5651-968c-9cf25f22cfc5
 notebook_layout()

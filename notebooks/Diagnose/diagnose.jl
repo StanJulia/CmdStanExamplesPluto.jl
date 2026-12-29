@@ -1,20 +1,8 @@
 ### A Pluto.jl notebook ###
-# v0.20.4
+# v1.1.2
 
 using Markdown
 using InteractiveUtils
-
-# ╔═╡ 15c22307-89c8-531a-b455-a440ce8fc5ef
-md"""
-# Neal's funnel: diagnosing a bad parameterization
-
-Neal's funnel in its centered parameterization samples badly; the
-non-centered version fixes it. `sampler_diagnostics` makes the checks of
-CmdStan's `bin/diagnose` (v10's `diagnose(sm)`) and returns them as values;
-`print = true` also shows its report (in the cell's log).
-
-This notebook runs `examples/Diagnose/diagnose.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
-"""
 
 # ╔═╡ 1b723fb6-9c1b-56ca-bb19-bfeb9c9de534
 using Pkg
@@ -35,6 +23,18 @@ begin
 	# Page layout, from the StatisticalRethinking support package
 	using StatisticalRethinkingCmdStanPlutoSupport: notebook_layout
 end
+
+# ╔═╡ 15c22307-89c8-531a-b455-a440ce8fc5ef
+md"""
+# Neal's funnel: diagnosing a bad parameterization
+
+Neal's funnel in its centered parameterization samples badly; the
+non-centered version fixes it. `sampler_diagnostics` makes the checks of
+CmdStan's `bin/diagnose` (v10's `diagnose(sm)`) and returns them as values;
+`print = true` also shows its report (in the cell's log).
+
+This notebook runs `examples/Diagnose/diagnose.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
+"""
 
 # ╔═╡ f347e3b1-1231-5660-bc27-4fd825e004a2
 notebook_layout()

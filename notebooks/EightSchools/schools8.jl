@@ -1,19 +1,8 @@
 ### A Pluto.jl notebook ###
-# v0.20.4
+# v1.1.2
 
 using Markdown
 using InteractiveUtils
-
-# ╔═╡ 809d0a7b-9a5b-510b-b9a2-da74d8109a30
-md"""
-# Eight schools, non-centered
-
-The classic hierarchical model of coaching effects in eight schools, in its
-non-centered form (`theta = mu + tau * eta`). The plots show the partial
-pooling: each school's estimate is pulled toward the overall mean.
-
-This notebook runs `examples/EightSchools/schools8.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
-"""
 
 # ╔═╡ 4f983593-9218-57b9-9732-7f22e93c907b
 using Pkg
@@ -34,6 +23,17 @@ begin
 	# Page layout, from the StatisticalRethinking support package
 	using StatisticalRethinkingCmdStanPlutoSupport: notebook_layout
 end
+
+# ╔═╡ 809d0a7b-9a5b-510b-b9a2-da74d8109a30
+md"""
+# Eight schools, non-centered
+
+The classic hierarchical model of coaching effects in eight schools, in its
+non-centered form (`theta = mu + tau * eta`). The plots show the partial
+pooling: each school's estimate is pulled toward the overall mean.
+
+This notebook runs `examples/EightSchools/schools8.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
+"""
 
 # ╔═╡ 21a87a65-24f0-590a-acb9-fabc69db04c0
 notebook_layout()

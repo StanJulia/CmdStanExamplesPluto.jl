@@ -1,19 +1,8 @@
 ### A Pluto.jl notebook ###
-# v0.20.4
+# v1.1.2
 
 using Markdown
 using InteractiveUtils
-
-# ╔═╡ eaf7e278-7f39-5f54-8d5f-f8da4ffc8106
-md"""
-# The Diagnose method: checking gradients
-
-CmdStan's `diagnose` method compares the model's gradients (from automatic
-differentiation) with finite differences, at a random point. This checks a
-model's implementation, not a sampler run (for that, see the funnel notebook).
-
-This notebook runs `examples/Methods/Diagnose/diagnose.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
-"""
 
 # ╔═╡ 65763250-5cc7-5f78-805d-1411016adfa4
 using Pkg
@@ -34,6 +23,17 @@ begin
 	# Page layout, from the StatisticalRethinking support package
 	using StatisticalRethinkingCmdStanPlutoSupport: notebook_layout
 end
+
+# ╔═╡ eaf7e278-7f39-5f54-8d5f-f8da4ffc8106
+md"""
+# The Diagnose method: checking gradients
+
+CmdStan's `diagnose` method compares the model's gradients (from automatic
+differentiation) with finite differences, at a random point. This checks a
+model's implementation, not a sampler run (for that, see the funnel notebook).
+
+This notebook runs `examples/Methods/Diagnose/diagnose.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
+"""
 
 # ╔═╡ 18fec590-7064-5dfb-8433-4efe9e1c3796
 notebook_layout()

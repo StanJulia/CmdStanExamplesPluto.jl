@@ -1,20 +1,8 @@
 ### A Pluto.jl notebook ###
-# v0.20.4
+# v1.1.2
 
 using Markdown
 using InteractiveUtils
-
-# ╔═╡ 63ca3a37-4cae-53d4-89a7-16c3e94d1935
-md"""
-# Dyes: matrix data and Chains sections
-
-The BUGS Dyes example: yields of 5 samples from each of 6 batches. The data
-are a matrix, passed once as a `Dict` with `Symbol` keys and once as a
-`NamedTuple`; with the same seed both give the same draws. The `Chains`
-object is regrouped so the batch means get their own section.
-
-This notebook runs `examples/Dyes/dyes.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
-"""
 
 # ╔═╡ 4664a1a6-6eea-507b-9566-465dafb51fa3
 using Pkg
@@ -35,6 +23,18 @@ begin
 	# Page layout, from the StatisticalRethinking support package
 	using StatisticalRethinkingCmdStanPlutoSupport: notebook_layout
 end
+
+# ╔═╡ 63ca3a37-4cae-53d4-89a7-16c3e94d1935
+md"""
+# Dyes: matrix data and Chains sections
+
+The BUGS Dyes example: yields of 5 samples from each of 6 batches. The data
+are a matrix, passed once as a `Dict` with `Symbol` keys and once as a
+`NamedTuple`; with the same seed both give the same draws. The `Chains`
+object is regrouped so the batch means get their own section.
+
+This notebook runs `examples/Dyes/dyes.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
+"""
 
 # ╔═╡ 2a02a1a8-716f-5654-96cb-12ef8e911680
 notebook_layout()

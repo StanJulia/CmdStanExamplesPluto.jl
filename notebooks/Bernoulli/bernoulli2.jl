@@ -1,21 +1,8 @@
 ### A Pluto.jl notebook ###
-# v0.20.4
+# v1.1.2
 
 using Markdown
 using InteractiveUtils
-
-# ╔═╡ fe8f36c0-6851-5370-aa84-a6a90534c9f4
-md"""
-# Bernoulli: one model, two runs
-
-One compiled model, run twice with different seeds. In Stan.jl v10 a second
-run overwrote the first one's files unless the model was copied to a new
-`tmpdir`. In CmdStan.jl every run gets its own files
-(`<name>_sample_run<k>_<chain>.csv`), so both results stay readable. The
-warmup draws are saved too.
-
-This notebook runs `examples/Bernoulli/bernoulli2.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
-"""
 
 # ╔═╡ 4348a689-3843-5c78-915e-117a9b84c724
 using Pkg
@@ -36,6 +23,19 @@ begin
 	# Page layout, from the StatisticalRethinking support package
 	using StatisticalRethinkingCmdStanPlutoSupport: notebook_layout
 end
+
+# ╔═╡ fe8f36c0-6851-5370-aa84-a6a90534c9f4
+md"""
+# Bernoulli: one model, two runs
+
+One compiled model, run twice with different seeds. In Stan.jl v10 a second
+run overwrote the first one's files unless the model was copied to a new
+`tmpdir`. In CmdStan.jl every run gets its own files
+(`<name>_sample_run<k>_<chain>.csv`), so both results stay readable. The
+warmup draws are saved too.
+
+This notebook runs `examples/Bernoulli/bernoulli2.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
+"""
 
 # ╔═╡ ad376a70-3171-510c-9af3-e49a2df8e522
 notebook_layout()

@@ -1,20 +1,8 @@
 ### A Pluto.jl notebook ###
-# v0.20.4
+# v1.1.2
 
 using Markdown
 using InteractiveUtils
-
-# ╔═╡ d4389980-f60d-5356-bc84-84d47ab549aa
-md"""
-# Walkthrough 2: simulated data, inits, reading results
-
-Statistical Rethinking's model m6.1: height on the lengths of both legs. The
-two legs are almost the same length, so the two slopes are nearly collinear:
-their sum is well determined, each on its own is not. The notebook also
-shows starting values and the ways to read results.
-
-This notebook runs `examples/Walkthrough/walkthrough2.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
-"""
 
 # ╔═╡ 70c4006e-1f6f-5407-b9e2-50454e674cba
 using Pkg
@@ -37,6 +25,18 @@ begin
 	# Used by this example
 	using Distributions, Random
 end
+
+# ╔═╡ d4389980-f60d-5356-bc84-84d47ab549aa
+md"""
+# Walkthrough 2: simulated data, inits, reading results
+
+Statistical Rethinking's model m6.1: height on the lengths of both legs. The
+two legs are almost the same length, so the two slopes are nearly collinear:
+their sum is well determined, each on its own is not. The notebook also
+shows starting values and the ways to read results.
+
+This notebook runs `examples/Walkthrough/walkthrough2.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
+"""
 
 # ╔═╡ 130519b7-f80a-5aef-bea3-d835f5241163
 notebook_layout()

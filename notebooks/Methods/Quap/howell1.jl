@@ -1,20 +1,8 @@
 ### A Pluto.jl notebook ###
-# v0.20.4
+# v1.1.2
 
 using Markdown
 using InteractiveUtils
-
-# ╔═╡ 895d9b79-c48a-5aa3-b362-1b62004b7b14
-md"""
-# quap: a quadratic approximation (Statistical Rethinking m4.1)
-
-`quap` finds the posterior mode with `Optimize`, then runs CmdStan's
-`Laplace` method there: a normal approximation of the posterior, as `quap` in
-Statistical Rethinking. It replaces StanQuap.jl's `stan_quap`. The heights of
-the !Kung adults are used, and the approximation is compared with NUTS.
-
-This notebook runs `examples/Methods/Quap/howell1.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
-"""
 
 # ╔═╡ 2cd57dc1-6ec2-58c9-8730-ba745f92f2af
 using Pkg
@@ -37,6 +25,18 @@ begin
 	# Used by this example
 	using CSV
 end
+
+# ╔═╡ 895d9b79-c48a-5aa3-b362-1b62004b7b14
+md"""
+# quap: a quadratic approximation (Statistical Rethinking m4.1)
+
+`quap` finds the posterior mode with `Optimize`, then runs CmdStan's
+`Laplace` method there: a normal approximation of the posterior, as `quap` in
+Statistical Rethinking. It replaces StanQuap.jl's `stan_quap`. The heights of
+the !Kung adults are used, and the approximation is compared with NUTS.
+
+This notebook runs `examples/Methods/Quap/howell1.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
+"""
 
 # ╔═╡ eae38ef0-37db-5b09-8f9a-4818495602d5
 notebook_layout()

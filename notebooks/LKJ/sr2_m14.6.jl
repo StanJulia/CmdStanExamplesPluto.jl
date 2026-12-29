@@ -1,21 +1,8 @@
 ### A Pluto.jl notebook ###
-# v0.20.4
+# v1.1.2
 
 using Markdown
 using InteractiveUtils
-
-# ╔═╡ 8e81757d-2da2-57e6-877d-bee43b5ac375
-md"""
-# An instrumental variable (Statistical Rethinking m14.6)
-
-Education `E` and wages `W` share an unobserved confound `U`; the quarter of
-birth `Q` affects `E` only, so it can serve as an instrument. The model fits
-`E` and `W` jointly with a correlation matrix `Rho` (LKJ prior). In the
-simulation `E` has no effect on `W`: `bEW` should be near zero, while the
-confound shows up as a positive `Rho[1,2]`.
-
-This notebook runs `examples/LKJ/sr2_m14.6.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
-"""
 
 # ╔═╡ c2bb75e4-3bd2-5aba-a6f9-ea72e638e6ce
 using Pkg
@@ -38,6 +25,19 @@ begin
 	# Used by this example
 	using Distributions, Random, StatsBase
 end
+
+# ╔═╡ 8e81757d-2da2-57e6-877d-bee43b5ac375
+md"""
+# An instrumental variable (Statistical Rethinking m14.6)
+
+Education `E` and wages `W` share an unobserved confound `U`; the quarter of
+birth `Q` affects `E` only, so it can serve as an instrument. The model fits
+`E` and `W` jointly with a correlation matrix `Rho` (LKJ prior). In the
+simulation `E` has no effect on `W`: `bEW` should be near zero, while the
+confound shows up as a positive `Rho[1,2]`.
+
+This notebook runs `examples/LKJ/sr2_m14.6.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
+"""
 
 # ╔═╡ fb3e7e17-32a5-5195-a6a6-4357a5871d5b
 notebook_layout()

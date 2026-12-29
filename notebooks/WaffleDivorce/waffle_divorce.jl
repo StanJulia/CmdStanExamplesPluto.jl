@@ -1,18 +1,8 @@
 ### A Pluto.jl notebook ###
-# v0.20.4
+# v1.1.2
 
 using Markdown
 using InteractiveUtils
-
-# ╔═╡ e3773a4c-bb59-5e98-9483-8bea871943d4
-md"""
-# Divorce rate and age at marriage (Statistical Rethinking m5.1)
-
-The divorce rate of the 50 US states on the median age at marriage, both
-standardized. The program also computes the pointwise log likelihood.
-
-This notebook runs `examples/WaffleDivorce/waffle_divorce.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
-"""
 
 # ╔═╡ 6da0354e-382d-5c98-92eb-e36e2672e668
 using Pkg
@@ -35,6 +25,16 @@ begin
 	# Used by this example
 	using CSV, StatsBase
 end
+
+# ╔═╡ e3773a4c-bb59-5e98-9483-8bea871943d4
+md"""
+# Divorce rate and age at marriage (Statistical Rethinking m5.1)
+
+The divorce rate of the 50 US states on the median age at marriage, both
+standardized. The program also computes the pointwise log likelihood.
+
+This notebook runs `examples/WaffleDivorce/waffle_divorce.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
+"""
 
 # ╔═╡ 4d9561f4-7849-5306-9e4f-2922d9fbb003
 notebook_layout()

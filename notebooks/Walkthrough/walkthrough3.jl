@@ -1,18 +1,8 @@
 ### A Pluto.jl notebook ###
-# v0.20.4
+# v1.1.2
 
 using Markdown
 using InteractiveUtils
-
-# ╔═╡ 13700d5a-421d-5650-b507-be24c227a852
-md"""
-# Walkthrough 3: plot the posterior
-
-The script plots the posterior of `theta` with GLMakie. Here the same plot is
-made with CairoMakie, followed by the AlgebraOfGraphics versions.
-
-This notebook runs `examples/Walkthrough/walkthrough3.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
-"""
 
 # ╔═╡ d9520b4c-2644-533a-a598-9b77b6704b38
 using Pkg
@@ -33,6 +23,16 @@ begin
 	# Page layout, from the StatisticalRethinking support package
 	using StatisticalRethinkingCmdStanPlutoSupport: notebook_layout
 end
+
+# ╔═╡ 13700d5a-421d-5650-b507-be24c227a852
+md"""
+# Walkthrough 3: plot the posterior
+
+The script plots the posterior of `theta` with GLMakie. Here the same plot is
+made with CairoMakie, followed by the AlgebraOfGraphics versions.
+
+This notebook runs `examples/Walkthrough/walkthrough3.jl` from [CmdStanExamples.jl](https://github.com/StanJulia/CmdStanExamples.jl).
+"""
 
 # ╔═╡ 17fe7b97-c83b-59a6-b8ea-ff58f001dabf
 notebook_layout()
